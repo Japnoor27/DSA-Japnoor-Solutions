@@ -15,22 +15,23 @@
  */
 class Solution {
     public List<List<Integer>> levelOrder(TreeNode root) {
-        List<List<Integer>> wlist=new ArrayList<>();
-        Queue <TreeNode> q=new LinkedList<TreeNode>();
-        if(root==null) return wlist;
-        q.offer(root);
+        Queue <TreeNode> q=new LinkedList<>();
+        q.add(root);
+        List<List<Integer>> ans=new ArrayList<>();
+        if(root==null) return ans;
         while(!q.isEmpty()){
-        int size=q.size();
-        List <Integer> sublist=new ArrayList<>();
-        for(int i=0;i<size;i++){
-            if(q.peek().left!=null) q.offer(q.peek().left);
-            if(q.peek().right!=null) q.offer(q.peek().right);
-            sublist.add(q.poll().val);
-            
+            int size=q.size();
+            List<Integer> list=new ArrayList<>();
+            while(size>0){
+                TreeNode curr=q.remove();
+                list.add(curr.val);
+                if(curr.left!=null) q.add(curr.left);
+                if(curr.right!=null) q.add(curr.right);
+                size--;
+            }
+ans.add(list);
 
         }
-        wlist.add(sublist);
-    }
-    return wlist;
+return ans;
     }
 }
