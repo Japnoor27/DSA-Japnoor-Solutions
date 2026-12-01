@@ -16,36 +16,28 @@
 class Solution {
     public int maxLevelSum(TreeNode root) {
         Queue <TreeNode> q=new LinkedList<>();
-        ArrayList<Integer> arr=new ArrayList<>();
-        q.add(root);
-        if(root==null){
-            return 1;
-        }
-        while(!q.isEmpty()){
-            TreeNode curr;
-            int size=q.size();
-            int sum=0;
-            while(size>0){
-                curr=q.remove();
-                sum+=curr.val;
-                if(curr.left!=null){
-                    q.add(curr.left);
-                }
-                if(curr.right!=null){
-                    q.add(curr.right);
-                }
-                size--;
-            }
-            arr.add(sum);
-        }
-        int max=Integer.MIN_VALUE;
-        int ind=0;
-        for(int i=0;i<arr.size();i++){
-            if(arr.get(i)>max){
-                max=arr.get(i);
-                ind=i;
-            }
-        }
-        return ind+1;
+        if(root==null) return 0;
+          int max=Integer.MIN_VALUE;
+          q.add(root);
+          int level=1;
+          int ans=1;
+while(!q.isEmpty()){
+    int size=q.size();
+    int sum=0;
+    while(size>0){
+        TreeNode curr=q.remove();
+        if(curr.left!=null) q.add(curr.left);
+        if(curr.right!=null) q.add(curr.right);
+        sum+=curr.val;
+        size--;
+       
+    }
+    if(sum>max){
+        max=sum;
+        ans=level;
+    }
+    level++;
+}
+return ans;
     }
 }
