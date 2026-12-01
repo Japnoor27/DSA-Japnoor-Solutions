@@ -31,7 +31,7 @@ class Solution {
                 if(curr.right!=null) q.add(curr.right);
                 size--;
             }
-            ans.add((double)sum/cnt);
+            ans.add(sum/cnt);
          }
          return ans;
     }
