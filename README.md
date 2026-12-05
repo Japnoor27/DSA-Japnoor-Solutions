@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0213-house-robber-ii) |
@@ -605,6 +606,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0867-transpose-matrix](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0867-transpose-matrix) |
 | [2643-row-with-maximum-ones](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/2643-row-with-maximum-ones) |
@@ -887,6 +889,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0200-number-of-islands) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0386-lexicographical-numbers](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0386-lexicographical-numbers) |
 | [0404-sum-of-left-leaves](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0404-sum-of-left-leaves) |
@@ -957,6 +960,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0547-number-of-provinces) |
@@ -970,6 +974,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0547-number-of-provinces) |
 ## Enumeration
 |  |
