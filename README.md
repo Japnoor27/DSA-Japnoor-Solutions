@@ -892,6 +892,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Tree
@@ -958,6 +959,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0547-number-of-provinces](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Data Stream
@@ -968,6 +970,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0547-number-of-provinces) |
 ## Enumeration
 |  |
 | ------- |
@@ -1177,4 +1180,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Japnoor27/DSA-Japnoor-Solutions/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
