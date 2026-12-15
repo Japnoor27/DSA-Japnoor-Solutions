@@ -11,27 +11,24 @@ class Solution {
         return sol;
     }
 
-    boolean isSafe(int board[][], int row, int col, int N) {
+    int isSafe(int board[][], int row, int col, int N) {
 
-        // Check current column
-        for(int i=0; i<row; i++)
-            if(board[i][col] == 1) return false;
+        for(int i=0; i<col; i++)
+            if(board[row][i] == 1) return 0;
 
-        // Upper-left diagonal
         for(int i=row-1, j=col-1; i>=0 && j>=0; i--,j--)
-            if(board[i][j] == 1) return false;
+            if(board[i][j] == 1) return 0;
 
-        // Upper-right diagonal
-        for(int i=row-1, j=col+1; i>=0 && j<N; i--,j++)
-            if(board[i][j] == 1) return false;
+        for(int i=row+1, j=col-1; i<N && j>=0; i++,j--)
+            if(board[i][j] == 1) return 0;
 
-        return true;
+        return 1;
     }
 
-    void solveNQUtil(int board[][], int row, int N,
-                     List<List<String>> sol) {
+    boolean solveNQUtil(int board[][], int col, int N,
+                        List<List<String>> sol) {
 
-        if(row == N) {
+        if(col == N) {
             List<String> ans = new ArrayList<>();
 
             for(int i=0; i<N; i++) {
@@ -48,19 +45,23 @@ class Solution {
             }
 
             sol.add(ans);
-            return;
+            return true;
         }
 
-        for(int j=0; j<N; j++) {
+        boolean found = false;
 
-            if(isSafe(board, row, j, N)) {
+        for(int i=0; i<N; i++) {
+            if(isSafe(board, i, col, N) == 1) {
 
-                board[row][j] = 1;
+                board[i][col] = 1;
 
-                solveNQUtil(board, row+1, N, sol);
+                if(solveNQUtil(board, col+1, N, sol))
+                    found = true;
 
-                board[row][j] = 0;
+                board[i][col] = 0;
             }
         }
+
+        return found;
     }
 }
