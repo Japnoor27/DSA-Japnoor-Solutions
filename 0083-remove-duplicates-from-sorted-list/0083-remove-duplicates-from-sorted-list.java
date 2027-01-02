@@ -10,19 +10,19 @@
  */
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
-        if(head==null)return null;
-        ListNode prev=head;
-        ListNode temp=head.next;
-        while(temp!=null){
-            if(temp.val==prev.val){
-                prev.next=temp.next;
-                temp=temp.next;
-            }
-            else{
-                prev=temp;
-                temp=temp.next;
-            }
-        }
-        return head;
+     Map <Integer,Integer> map=new TreeMap<>();
+     ListNode temp=head;
+
+     while(temp!=null){
+map.put(temp.val,map.getOrDefault(temp.val,0)+1);
+temp=temp.next;
+     }
+     ListNode dummy=new ListNode(-1);
+     ListNode l1=dummy;
+     for(int key:map.keySet()){
+        l1.next=new ListNode(key);
+        l1=l1.next;
+     }
+     return dummy.next;
     }
 }
