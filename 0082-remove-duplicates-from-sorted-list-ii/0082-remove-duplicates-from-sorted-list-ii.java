@@ -10,22 +10,21 @@
  */
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
-        int[] freq=new int[201];
-        ListNode temp=head;
-        while(temp!=null){
-            freq[temp.val+100]++;
-            temp=temp.next;
+      Map <Integer,Integer> map=new TreeMap<>();
+     ListNode temp=head;
+
+     while(temp!=null){
+map.put(temp.val,map.getOrDefault(temp.val,0)+1);
+temp=temp.next;
+     }
+     ListNode dummy=new ListNode(-1);
+     ListNode l1=dummy;
+     for(int key:map.keySet()){
+        if(map.get(key)==1){
+            l1.next=new ListNode(key);
+        l1=l1.next;
         }
-        ListNode dummy=new ListNode(0);
-        ListNode l1=dummy;
-        temp=head;
-        while(temp!=null){
-            if(freq[temp.val+100]==1){
-                l1.next=new ListNode(temp.val);
-                l1=l1.next;
-            }
-            temp=temp.next;
-        }
-        return dummy.next;
+     }
+     return dummy.next;
     }
 }
