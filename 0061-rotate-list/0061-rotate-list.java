@@ -10,17 +10,17 @@
  */
 class Solution {
     public ListNode rotateRight(ListNode head, int k) {
-        if(head==null || head.next==null ||k==0) return head;
+        if(head==null) return null;
         ListNode temp=head;
-        int n=1;
+        int len=1;
         while(temp.next!=null){
+            len++;
             temp=temp.next;
-            n++;
         }
+        k=k%len;
         temp.next=head;
-        k=k%n;
-        int jump=n-k;
-        temp=head;
+        int jump=len-k;
+        temp=temp.next;
         while(jump>1){
             temp=temp.next;
             jump--;
